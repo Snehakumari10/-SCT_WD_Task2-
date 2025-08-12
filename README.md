@@ -43,6 +43,4 @@ Organizing JavaScript code for readability and maintainability.
 
 Open the index.html file in your browser.
 
-## To Run
 
-Open the index.html file in your browser.
